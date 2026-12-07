@@ -74,8 +74,7 @@
         tags: ['Carved Stone & Wood', 'Classical Kufic & Thuluth', 'Civic Inscriptions'],
         synthesis: [
           { label: 'Visual Observation', title: 'Architectural permanence of script', text: 'Stone lintels, wooden cenotaphs, and ceramic panels show how Arabic lettering historically functioned as a civic anchor—designed to weather centuries rather than a single commercial season.' },
-          { label: 'Typographic Lineage', title: 'From mosque frieze to shopboard', text: 'The thick-and-thin rhythmic modulation of Thuluth and geometric Kufic seen in the museum galleries directly informs the proportions later painted onto Cairo’s wooden storefronts.' },
-          { label: 'Field Note', title: 'Museum glass vs. living street', text: '[ADD HERE: Add your team’s specific observation from the Museum of Islamic Art visit—which inscription, gallery, or object stood out most.]' }
+          { label: 'Typographic Lineage', title: 'From mosque frieze to shopboard', text: 'The thick-and-thin rhythmic modulation of Thuluth and geometric Kufic seen in the museum galleries directly informs the proportions later painted onto Cairo’s wooden storefronts.' }
         ],
         media: [
           {
@@ -110,8 +109,7 @@
         tags: ['Working Studio', 'Qalam & Ink Craft', 'Living Apprenticeship'],
         synthesis: [
           { label: 'Studio Craft', title: 'Discipline of the dot & reed pen', text: 'Observing students measure letter height with rhombic ink dots (nuqat) reveals why hand-painted street signs carry visual balance that computer-stretched fonts lack.' },
-          { label: 'Material Culture', title: 'Tools built for the hand', text: 'Trimmed bamboo and Handam pens, silk-lined inkwells, and handmade exemplar sheets show that calligraphy relies on tactile calibration between wrist pressure, nib cut, and surface.' },
-          { label: 'Field Note', title: 'Living heritage in Al-Khalifa', text: '[ADD HERE: Add what stood out during your visit to Al Qalam School—the classroom atmosphere, student exercises, or tools you documented.]' }
+          { label: 'Material Culture', title: 'Tools built for the hand', text: 'Trimmed bamboo and Handam pens, silk-lined inkwells, and handmade exemplar sheets show that calligraphy relies on tactile calibration between wrist pressure, nib cut, and surface.' }
         ],
         media: [
           {
@@ -119,7 +117,7 @@
             src: 'photos/WhatsApp-Image-2019-08-09-at-2.20.00-PM-1.jpeg.jpg',
             fallback: 'photos/01.jpg',
             badge: 'Studio Session · Photo 1',
-            title: 'Calligraphy Workshop at Al Qalam School (Photo courtesy of Al Qalam School)',
+            title: 'Calligraphy Workshop at Al Qalam School',
             note: 'Students and instructors practicing classical letterforms surrounded by framed calligraphic works.'
           },
           {
@@ -127,7 +125,7 @@
             src: 'photos/image_6e9b25.jpg',
             fallback: 'photos/02.jpg',
             badge: 'Close-Up · Photo 2',
-            title: 'Drafting Geometric Kufic & Script Proportions (Photo courtesy of Al Qalam School)',
+            title: 'Drafting Geometric Kufic & Script Proportions',
             note: 'Measuring dot-grid proportions by hand on paper—the foundational discipline behind street lettering.'
           },
           {
@@ -135,7 +133,7 @@
             src: 'photos/qalam3.webp',
             badge: 'Consultation Circle · Photo 3',
             title: 'Artist Consultation Session & Discussion Circle (Photo courtesy of Al Qalam School)',
-            note: 'The consultation sessions offer a golden opportunity for students and learners to meet leading artists, see their creative works and their unique and rich artistic experience.'
+            note: 'The consultation sessions offer a golden opportunity for students and learners to meet leading artists, see their creative works and their unique and rich artistic experience, and benefit from their sound and inspiring experience and guidance through discussion circles.'
           }
         ]
       },
@@ -148,18 +146,29 @@
         tags: ['Hand-Painted Transoms', 'Sculpted Metal', 'Plastification Contrast'],
         synthesis: [
           { label: 'Urban Contrast', title: 'Layered craft vs. "plastification"', text: 'Comparing surviving facades like Lotus Stationery and A. Buccellati against their monochrome plastic replacements exposes how uniform box signs flatten neighbourhood character.' },
-          { label: 'Materiality', title: 'Glass transoms, enamel & sculpted metal', text: 'Older Downtown shops combined reverse-painted glass transoms, hand-brushed sub-listings, and raised metal Arabic-Latin typography tailored to each building’s architecture.' },
-          { label: 'Field Note', title: 'Walking Talaat Harb & Kasr El Nil', text: '[ADD HERE: Add your specific observations from walking Downtown streets—which storefronts still preserve original lettering and where flex banners dominate.]' }
+          { label: 'Materiality', title: 'Glass transoms, enamel & sculpted metal', text: 'Older Downtown shops combined reverse-painted glass transoms, hand-brushed sub-listings, and raised metal Arabic-Latin typography tailored to each building’s architecture.' }
         ],
         media: [
-          { type: 'image', src: 'photos/lotusOld3.jpeg', badge: 'Surviving Craft · Photo 1', title: 'Lotus Stationery Facade (Kasr El Nil St.)', note: 'Original sculpted metal Arabic sign and hand-painted glass transom before plastic replacement.' },
-          { type: 'image', src: 'photos/buccellatiOld1.jpeg', badge: 'Historic Facade · Photo 2', title: 'A. Buccellati (Midan Mustafa Kamel)', note: 'Bilingual sculpted lettering paired with a hand-painted surveyor emblem before facade standardization.' },
+          {
+            type: 'image',
+            src: 'photos/lotusOld3.jpeg',
+            badge: 'Surviving Craft · Photo 1',
+            title: 'Lotus Stationery Facade (Kasr El Nil St.)',
+            note: 'Original sculpted metal Arabic sign and hand-painted glass transom before plastic replacement.'
+          },
+          {
+            type: 'image',
+            src: 'photos/buccellatiOld1.jpeg',
+            badge: 'Historic Facade · Photo 2',
+            title: 'A. Buccellati (Midan Mustafa Kamel)',
+            note: 'Bilingual sculpted lettering paired with a hand-painted surveyor emblem before facade standardization.'
+          },
           {
             type: 'image',
             src: 'photos/curaSt2.webp',
             badge: 'Surviving Craft · Photo 3',
             title: 'Stephenson’s Pharmacy (أجزاخانة ستيفنسون — Wust El Balad)',
-            note: 'A old pharmacy pairing a raised bilingual upper fascia (“أجزاخانة ستيفنسون") with a finely hand-lettered glass transom above the wooden doorway and gilded window signage.'
+            note: 'Preserved Downtown apothecary storefront pairing a raised bilingual upper fascia (“أجزاخانة ستيفنسون / STEPHENSON’S PHARMACY”) with a finely hand-lettered glass transom above the wooden doorway and gilded window signage.'
           }
         ]
       },
@@ -172,18 +181,29 @@
         tags: ['Streamline Moderne Blade Signs', 'Hand-Painted Posters', 'Open-Air Galleries'],
         synthesis: [
           { label: 'Architectural Signage', title: 'Vertical Kufic-inspired blade signs', text: 'Theatres like Cinema Metro integrated stacked geometric Arabic lettering directly into their Streamline Moderne facades, anchoring the streetscape day and night.' },
-          { label: 'Visual Erasure', title: 'From brushed billboards to vinyl prints', text: 'Monumental hand-painted film posters once brought expressive brushwork and sweeping yellow Arabic titles to Downtown squares—now replaced by disposable printed vinyl.' },
-          { label: 'Field Note', title: 'Downtown theatre corridor today', text: '[ADD HERE: Add what you observed outside Downtown’s historic cinemas during your fieldwork walk.]' }
+          { label: 'Visual Erasure', title: 'From brushed billboards to vinyl prints', text: 'Monumental hand-painted film posters once brought expressive brushwork and sweeping yellow Arabic titles to Downtown squares—now replaced by disposable printed vinyl.' }
         ],
         media: [
-          { type: 'image', src: 'photos/04.jpg', badge: 'Theatre Facade · Photo 1', title: 'Cinema Metro Illuminated Blade Sign', note: 'Stacked geometric Arabic lettering on Talaat Harb Street anchoring Downtown’s theatrical identity.' },
-          { type: 'image', src: 'photos/05.jpg', badge: 'Poster Archive · Photo 2', title: 'Hand-Painted Cinema Poster (1957)', note: 'Sweeping yellow hand-lettered Arabic title and brushed portraits before vinyl printing took over.' },
+          {
+            type: 'image',
+            src: 'photos/04.jpg',
+            badge: 'Theatre Facade · Photo 1',
+            title: 'Cinema Metro Illuminated Blade Sign',
+            note: 'Stacked geometric Arabic lettering on Talaat Harb Street anchoring Downtown’s theatrical identity.'
+          },
+          {
+            type: 'image',
+            src: 'photos/05.jpg',
+            badge: 'Poster Archive · Photo 2',
+            title: 'Hand-Painted Cinema Poster (1957)',
+            note: 'Sweeping yellow hand-lettered Arabic title and brushed portraits before vinyl printing took over.'
+          },
           {
             type: 'image',
             src: 'photos/cinema3.webp',
             badge: 'Archival Facade · Photo 3',
             title: 'Cinema Diana Palace & Hand-Painted Bilingual Billboard (Downtown Cairo)',
-            note: 'Showing a monumental hand-painted billboard above its curved marquee, pairing English portraiture with a full-width strip of hand-lettered Arabic calligraphy.'
+            note: 'Archival street view of Diana Palace showing a monumental hand-painted billboard above its curved marquee, pairing English portraiture with a full-width strip of hand-lettered Arabic calligraphy (“جاك بيني ماري مارتن فريد ألن روتشستر في حب جارك”).'
           }
         ]
       },
@@ -197,8 +217,7 @@
         tags: ['Moving Canvases', 'Quranic Blessings', 'Street Slang & Route Art'],
         synthesis: [
           { label: 'Living Vernacular', title: 'Calligraphy on the move', text: 'While fixed shopfronts increasingly switch to printed plastic, microbuses remain an active folk canvas where hand-lettered scripts travel across every Cairo district.' },
-          { label: 'Bending the Rules', title: 'Faith, humour, and street identity', text: 'Rear windows and side panels pair protective Quranic phrases and prayers with playful, rule-bending slang (Falemban, 2021) and bold hand-painted route numbers.' },
-          { label: 'Field Note', title: 'Ramses & Abdel Moneim Riad hubs', text: '[ADD HERE: Add the specific phrases, colour palettes, or microbus lettering styles you documented at the hubs.]' }
+          { label: 'Bending the Rules', title: 'Faith, humour, and street identity', text: 'Rear windows and side panels pair protective Quranic phrases and prayers with playful, rule-bending slang (Falemban, 2021) and bold hand-painted route numbers.' }
         ],
         media: [
           { type: 'image', src: 'photos/site-05-01.jpg', badge: 'Hub Fieldwork · Photo 1', title: 'Rear-Window Calligraphy & Blessings', note: 'Drop your Ramses / Abdel Moneim Riad microbus photo as photos/site-05-01.jpg.' },
