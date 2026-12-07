@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research & Context — Fading Strokes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="ar">خطوط</span><span>Fading Strokes</span></a>
+    <div class="links" id="links">
+      <a href="index.html">Home</a>
+      <a href="statement.html">Curatorial statement</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="research.html" aria-current="page">Research and context</a>
+      <a href="entries.html">Entries</a>
+      <a href="journal.html">Field journal</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section class="band" id="context">
+  <div class="wrap">
+    <h2>Research and context</h2>
+    <div class="two">
+      <div>
+        <h3>Background overview</h3>
+        <p>For centuries, Arabic calligraphy has been a central part of Cairo’s public buildings and street life. Skilled calligraphers (khattatin) gave every Cairo street its own personality: neighbourhood shopfronts in Wust El Balad, giant hand-painted movie posters, and colourful microbuses. Working with hand-mixed paints and brushes, they measured boards by eye and created unique lettering for each business.</p>
+        <p>Over the past twenty years, however, fast and cheap digital plastic printing has taken over. Mass-produced flex banners are replacing hand-painted signs across the city, changing how Cairo looks and threatening the livelihoods of traditional sign painters.</p>
+      </div>
+      <div>
+        <h3>Significance</h3>
+        <p>Once these boards are painted over or taken down, they are lost forever. Studying the craft shows that heritage is not only found inside museums or ancient monuments; it lives on street corners, shop doors, and microbus windows.</p>
+        <p>Recording these strokes highlights the value of human labour, and reminds viewers that Cairo’s visual identity is built by the working people who live and create in the city every day.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:28px">Key concepts and definitions</h3>
+    <div class="concepts">
+      <div class="card"><span class="ar">خط · خطاط</span><h3>Khatt and khattat</h3><p>Khatt is the art of Arabic calligraphy; a khattat is the trained calligrapher or sign painter who creates it by hand.</p></div>
+      <div class="card"><span class="ar">حروف الشارع</span><h3>Street typography</h3><p>How traditional Arabic writing rules are adapted for shop signs, vehicles, and street art, sometimes broken to fit modern city life.</p></div>
+      <div class="card"><span class="ar">أرشيف حي</span><h3>Living archive</h3><p>Treating Cairo’s walls, shopfronts, and vehicles as a history book that shows the city’s culture changing in real time.</p></div>
+      <div class="card"><span class="ar">يدوي · مطبوع</span><h3>Handmade vs digital</h3><p>Signs painted by hand on wood, metal, or walls, against signs designed on a computer and printed on plastic sheets.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band question">
+  <div class="wrap">
+    <small>The central question</small>
+    <h2>How does the vanishing art of hand-painted street typography reflect the broader shift in Cairo’s visual and cultural identity?</h2>
+    <div class="two">
+      <p>At its heart is a conflict between modern convenience and cultural heritage. Digital banners are cheaper, faster to replace, and give businesses a neat, uniform look.</p>
+      <p>Yet as these machine-made signs spread, they push out skilled local craftsmen and make Cairo’s neighbourhoods start to look identical to one another.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sites">
+  <div class="wrap">
+    <h2>Interactive fieldwork map: five sites, one walk through Cairo</h2>
+    <p class="lead">Zoom, pan, or select any pin on the live Cairo map to explore the field observations, visual synthesis, photographs, and street clips gathered at each location.</p>
+
+    <div class="map-wrap">
+      <div class="map-bar">
+        <div class="map-legend">
+          <span><i class="leg-dot active"></i> Selected stop</span>
+          <span><i class="leg-dot idle"></i> Route stop (click pin to fly)</span>
+          <span><i class="leg-line"></i> Fieldwork route (١ → ٥)</span>
+        </div>
+        <div class="map-actions">
+          <span>Central &amp; Historic Cairo · 5 Sites</span>
+          <button type="button" class="route-btn" id="resetMapView" title="Zoom out to show all 5 fieldwork stops">Reset route view</button>
+        </div>
+      </div>
+
+      <!-- REAL INTERACTIVE LEAFLET MAP CONTAINER -->
+      <div id="cairoMap" class="leaflet-cairo-map" role="region" aria-label="Interactive Leaflet map of Cairo showing our five fieldwork locations"></div>
+
+      <div class="stop-pills" role="tablist" aria-label="Quick stop selector">
+        <button type="button" class="stop-pill" role="tab" data-stop="0" aria-selected="true"><span class="sp-num">١</span>Museum of Islamic Art</button>
+        <button type="button" class="stop-pill" role="tab" data-stop="1" aria-selected="false"><span class="sp-num">٢</span>Al Qalam School</button>
+        <button type="button" class="stop-pill" role="tab" data-stop="2" aria-selected="false"><span class="sp-num">٣</span>Downtown Storefronts</button>
+        <button type="button" class="stop-pill" role="tab" data-stop="3" aria-selected="false"><span class="sp-num">٤</span>Cinema Districts</button>
+        <button type="button" class="stop-pill" role="tab" data-stop="4" aria-selected="false"><span class="sp-num">٥</span>Microbus Hubs</button>
+        <div class="route-nav">
+          <button type="button" class="route-btn" id="prevStop" disabled>← Prev</button>
+          <button type="button" class="route-btn" id="nextStop">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-stage" id="siteStage" role="tabpanel" aria-live="polite"></div>
+
+    <h3 style="margin-top:44px;margin-bottom:14px">Sources and field documentation</h3>
+    <div class="research">
+      <div class="card">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 5h8c1.5 0 2 1 2 2v15c0-1-.7-2-2-2H3zM23 5h-8c-1.5 0-2 1-2 2v15c0-1 .7-2 2-2h8z" fill="none" stroke="#d8322a" stroke-width="2"/></svg>Reading</h3>
+        <p>Shehab &amp; Nawar (2020) and Gharipour &amp; Schick (2013) on how Arabic lettering developed on walls and storefronts; Falemban (2021) on artists who stretch calligraphy’s rules.</p>
+      </div>
+      <div class="card">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="7" width="22" height="15" rx="2" fill="none" stroke="#d8322a" stroke-width="2"/><circle cx="13" cy="14.5" r="4.5" fill="none" stroke="#d8322a" stroke-width="2"/><path d="M8 7l2-3h6l2 3" fill="none" stroke="#d8322a" stroke-width="2"/></svg>Field walks</h3>
+        <p>Downtown, Al-Khalifa, and the transport hubs, photographing and filming surviving painted signs side by side with newer plastic banners.</p>
+      </div>
+      <div class="card">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 22V10l10-6 10 6v12M9 22v-7h8v7" fill="none" stroke="#d8322a" stroke-width="2"/></svg>School and museum</h3>
+        <p>Al Qalam School and Store for tools and teaching; the Museum of Islamic Art to link street lettering to centuries of script history.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band refs" id="refs" style="padding-top:0">
+  <div class="wrap">
+    <h2>References</h2>
+    <ol>
+      <li>Falemban, A. H. M. H. (2021). Arabic calligraphy outside of rules of writing. <i>Journal of Architecture, Art &amp; Humanistic Science, 6</i>(25), 397–417. <a href="https://doi.org/10.21608/mjaf.2020.24236.1522">https://doi.org/10.21608/mjaf.2020.24236.1522</a></li>
+      <li>Gharipour, M., &amp; Schick, İ. C. (Eds.). (2013). <i>Calligraphy and architecture in the Muslim world.</i> Edinburgh University Press.</li>
+      <li>Shehab, B., &amp; Nawar, H. (2020). <i>A history of Arab graphic design.</i> The American University in Cairo Press.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap grid">
+    <div>
+      <div class="ar">خطوط باهتة</div>
+      <p>Fading Strokes: Archiving Cairo’s Hand-Painted Identity. A curatorial project for CORE 2098, Selected Topics on Egypt, Fall 2026.</p>
+      <a class="cta" href="gallery.html">Walk the exhibition</a>
+    </div>
+    <div>
+      <h3>Curated by</h3>
+      <ul>
+        <li>Sabry El-Kaffas <span class="num">900225613</span></li>
+        <li>Mahmoud El-Badrawy <span class="num">900226124</span></li>
+        <li>Adham Said <span class="num">900221241</span></li>
+        <li>Mostafa Sayed <span class="num">900221124</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Submitted to</h3>
+      <ul>
+        <li>Dr. Yara Zidan</li>
+        <li>The American University in Cairo</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="lb" id="mediaLb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-box">
+    <div class="lb-top">
+      <span id="lbMeta">Stop ١ · Museum of Islamic Art</span>
+      <div class="lb-controls">
+        <button type="button" class="lb-btn" id="lbPrev" aria-label="Previous item">← Prev</button>
+        <button type="button" class="lb-btn" id="lbNext" aria-label="Next item">Next →</button>
+        <button type="button" class="lb-btn" id="lbClose" aria-label="Close viewer">Close ✕</button>
+      </div>
+    </div>
+    <div class="lb-media" id="lbMedia"></div>
+    <div class="lb-cap">
+      <h4 id="lbTitle"></h4>
+      <p id="lbNote"></p>
+    </div>
+  </div>
+</div>
+<script src="assets/shared.js"></script>
+</body>
+</html>
