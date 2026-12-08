@@ -2580,3 +2580,53 @@ figcaption span {
     grid-template-columns: minmax(0, 1fr)
   }
 }
+
+/* BLOG PHOTO PLACEHOLDER SLOT */
+.blog-ph-slot {
+  aspect-ratio: 4/3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px;
+  text-align: center;
+  background: light-dark(#f1ede4, #141d40);
+  border: 2px dashed var(--line);
+  border-radius: 8px;
+  color: var(--soft)
+}
+
+.blog-ph-slot .ar {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: 30px;
+  color: var(--blue);
+  line-height: 1.2
+}
+
+.blog-ph-slot b {
+  font-size: 14.5px;
+  color: var(--ink)
+}
+
+.blog-ph-slot small {
+  font-size: 12.5px
+}
+
+.blog-ph-slot code {
+  background: light-dark(#e5dfd2, #1c2754);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  color: var(--ink)
+}
+
+:root[data-theme=dark] .blog-ph-slot .ar {
+  color: var(--yel)
+}
+
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme=light]) .blog-ph-slot .ar {
+    color: var(--yel)
+  }
+}
