@@ -316,3 +316,8 @@ figcaption span{font-size:14.5px;color:#d6dcf2}
   .links a{padding:8px 10px;font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Map: label-free basemap with boosted contrast so streets and blocks stay visible */
+.cairo-tiles{filter:brightness(.75) contrast(1.9) saturate(1.2) sepia(.15)}
+.leaflet-cairo-map{background:#d9d3c4}
+.leaflet-control-layers{font-family:Alexandria,"Segoe UI",system-ui,sans-serif;font-size:13px;border-radius:10px;border:2px solid var(--blue)}

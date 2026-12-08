@@ -69,7 +69,7 @@
         num: '١',
         where: 'Bab al-Khalq',
         title: 'Museum of Islamic Art',
-        coords: [30.0444, 31.2524],
+        coords: [30.0446671, 31.2526837],
         summary: 'Monumental carved stone, wood, and ceramic inscriptions trace how classical Kufic, Thuluth, and Naskh scripts established Cairo’s public visual grammar centuries before modern street signs.',
         tags: ['Carved Stone & Wood', 'Classical Kufic & Thuluth', 'Civic Inscriptions'],
         synthesis: [
@@ -104,7 +104,7 @@
         num: '٢',
         where: 'Al-Khalifa · Darb al-Labbana',
         title: 'Al Qalam School',
-        coords: [30.0318, 31.2564],
+        coords: [30.032512, 31.2577518],
         summary: 'Tucked beside Sultan Hassan and Al-Rifa‘i, Al Qalam School keeps traditional qalam trimming, dot-proportion measurement, and disciplined script apprenticeship alive in historic Cairo.',
         tags: ['Working Studio', 'Qalam & Ink Craft', 'Living Apprenticeship'],
         synthesis: [
@@ -141,7 +141,7 @@
         num: '٣',
         where: 'Wust El Balad',
         title: 'Downtown storefronts',
-        coords: [30.0468, 31.2389],
+        coords: [30.0495739, 31.2442764],
         summary: 'Along Talaat Harb, Kasr El Nil, and Emad el-Din, historic sculpted metal signs and hand-painted glass transoms stand side by side with standardized plastic box banners.',
         tags: ['Hand-Painted Transoms', 'Sculpted Metal', 'Plastification Contrast'],
         synthesis: [
@@ -176,7 +176,7 @@
         num: '٤',
         where: 'Downtown · Talaat Harb',
         title: 'Cinema districts',
-        coords: [30.0493, 31.2398],
+        coords: [30.0517133, 31.2413869],
         summary: 'Downtown’s classic movie palaces once turned public squares into open-air galleries through monumental hand-painted posters and illuminated geometric Arabic blade signs.',
         tags: ['Streamline Moderne Blade Signs', 'Hand-Painted Posters', 'Open-Air Galleries'],
         synthesis: [
@@ -209,10 +209,9 @@
       },
       {
         num: '٥',
-        where: 'Ramses · Abdel Moneim Riad',
+        where: 'Abdel Moneim Riad',
         title: 'Microbus hubs',
-        coords: [30.0626, 31.2468],
-        secondaryHub: { coords: [30.0496, 31.2323], label: 'Abdel Moneim Riad Hub' },
+        coords: [30.0496, 31.23192],
         summary: 'At Cairo’s busiest transit hubs, microbuses operate as moving canvases—carrying hand-painted Quranic blessings, route numbers, and expressive street slang across the city.',
         tags: ['Moving Canvases', 'Quranic Blessings', 'Street Slang & Route Art'],
         synthesis: [
@@ -220,7 +219,7 @@
           { label: 'Bending the Rules', title: 'Faith, humour, and street identity', text: 'Rear windows and side panels pair protective Quranic phrases and prayers with playful, rule-bending slang (Falemban, 2021) and bold hand-painted route numbers.' }
         ],
         media: [
-          { type: 'image', src: 'photos/site-05-01.jpg', badge: 'Hub Fieldwork · Photo 1', title: 'Rear-Window Calligraphy & Blessings', note: 'Drop your Ramses / Abdel Moneim Riad microbus photo as photos/site-05-01.jpg.' },
+          { type: 'image', src: 'photos/site-05-01.jpg', badge: 'Hub Fieldwork · Photo 1', title: 'Rear-Window Calligraphy & Blessings', note: 'Drop your Abdel Moneim Riad microbus photo as photos/site-05-01.jpg.' },
           { type: 'image', src: 'photos/site-05-02.jpg', badge: 'Hub Fieldwork · Photo 2', title: 'Hand-Lettered Route Numbers & Slogans', note: 'Drop your second microbus hub photo as photos/site-05-02.jpg.' },
           { type: 'video', src: 'photos/site-05-vid.mp4', poster: 'photos/site-05-01.jpg', badge: 'Hub Motion · Video', title: 'Microbuses in Motion at the Hub', note: 'Drop your microbus hub video clip as photos/site-05-vid.mp4.' }
         ]
@@ -251,15 +250,20 @@
     if (mapEl && typeof L !== 'undefined') {
       leafletMap = L.map('cairoMap', { scrollWheelZoom: false });
 
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const tileUrl = prefersDark
-        ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-        : 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-
-      L.tileLayer(tileUrl, {
-        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-        maxZoom: 19
+      // Label-free basemaps (no street names): a contrast-boosted gray map, plus satellite
+      const grayMap = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
+        maxNativeZoom: 16,
+        maxZoom: 18,
+        className: 'cairo-tiles'
       }).addTo(leafletMap);
+
+      const satMap = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community',
+        maxZoom: 18
+      });
+
+      L.control.layers({ 'Map': grayMap, 'Satellite': satMap }, null, { position: 'topright', collapsed: false }).addTo(leafletMap);
 
       const latLngs = siteStops.map(s => s.coords);
       allBounds = L.latLngBounds(latLngs);
