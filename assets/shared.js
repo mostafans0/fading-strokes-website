@@ -485,4 +485,33 @@
 
     renderSiteStage(false);
   }
+
+  /* ==================== 5. ENTRIES PAGE: SOCIAL POST LIKES & SHARE ==================== */
+  document.querySelectorAll('[data-like-btn]').forEach(btn => {
+    const id = btn.dataset.likeBtn;
+    const key = 'fs_like_' + id;
+    const label = btn.querySelector('.like-label');
+    const sync = liked => {
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if (label) label.textContent = liked ? 'Liked' : 'Like';
+    };
+    sync(localStorage.getItem(key) === '1');
+    btn.addEventListener('click', () => {
+      const next = btn.getAttribute('aria-pressed') !== 'true';
+      localStorage.setItem(key, next ? '1' : '0');
+      sync(next);
+    });
+  });
+
+  document.querySelectorAll('.post-more[data-share-url]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const fullUrl = new URL(btn.dataset.shareUrl, window.location.href).href;
+      try {
+        await navigator.clipboard.writeText(fullUrl);
+        const orig = btn.textContent;
+        btn.textContent = '✓';
+        setTimeout(() => { btn.textContent = orig; }, 1400);
+      } catch (_) { }
+    });
+  });
 }
