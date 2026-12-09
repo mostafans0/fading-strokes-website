@@ -219,9 +219,27 @@
           { label: 'Bending the Rules', title: 'Faith, humour, and street identity', text: 'Rear windows and side panels pair protective Quranic phrases and prayers with playful, rule-bending slang (Falemban, 2021) and bold hand-painted route numbers.' }
         ],
         media: [
-          { type: 'image', src: 'photos/site-05-01.jpg', badge: 'Hub Fieldwork · Photo 1', title: 'Rear-Window Calligraphy & Blessings', note: 'Drop your Abdel Moneim Riad microbus photo as photos/site-05-01.jpg.' },
-          { type: 'image', src: 'photos/site-05-02.jpg', badge: 'Hub Fieldwork · Photo 2', title: 'Hand-Lettered Route Numbers & Slogans', note: 'Drop your second microbus hub photo as photos/site-05-02.jpg.' },
-          { type: 'video', src: 'photos/site-05-vid.mp4', poster: 'photos/site-05-01.jpg', badge: 'Hub Motion · Video', title: 'Microbuses in Motion at the Hub', note: 'Drop your microbus hub video clip as photos/site-05-vid.mp4.' }
+          {
+            type: 'image',
+            src: 'photos/micro5.png',
+            badge: 'Rear Window · Photo 1',
+            title: '“الفهمان تعبان والدنيا للعبيط جنه” (Street Aphorism)',
+            note: 'Angled white vinyl-cut Arabic proverb on a tinted microbus rear window (“The one who understands is exhausted, and the world is paradise for the naive”), turning daily Cairo traffic into a shared philosophical commentary.'
+          },
+          {
+            type: 'image',
+            src: 'photos/micro6.png',
+            badge: 'Rear Window · Photo 2',
+            title: '“اللي باعك بيعه واللي مباعكش بيعه برضو” (Street Humour)',
+            note: 'Diagonal white lettering stacked across a Volkswagen van window (“Sell the one who sold you out—and the one who hasn’t sold you out, sell them too; precaution is a duty”), blending dark street humour with bold typographic hierarchy.'
+          },
+          {
+            type: 'image',
+            src: 'photos/micro7.png',
+            badge: 'Cabin Visor · Photo 3',
+            title: '“شايل هم بكره ليه ما يمكن ربنا يخدك” (Interior Plaque)',
+            note: 'A blue-and-white rectangular cabin sign mounted above the windshield facing passengers (“Why carry tomorrow’s worries when God might take you today?”), pairing fatalistic Egyptian wit with clean civic-sign framing.'
+          }
         ]
       }
     ];
