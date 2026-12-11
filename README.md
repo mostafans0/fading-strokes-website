@@ -32,11 +32,10 @@ Through on-the-ground photography, archival comparisons, interactive maps, and f
 
 ## Curatorial Entries
 
-| :--- | :--- | :--- |
-| *Continuity and Change in Ink and Stone: How Cairenes Use Calligraphy Then and Now* |
-| *English Menus Over Arabic Calligraphy: Linguistic Shifts in Cairo’s Dining Scene* |
-| *Moving Canvases: What Cairo’s Drivers Write on Their Vehicles* |
-| *The Writing on the Wall: Calligraphy in the January 25 and June 30 Revolutions* |
+1) *Continuity and Change in Ink and Stone: How Cairenes Use Calligraphy Then and Now*
+2) *English Menus Over Arabic Calligraphy: Linguistic Shifts in Cairo’s Dining Scene*
+3) *Moving Canvases: What Cairo’s Drivers Write on Their Vehicles*
+4) *The Writing on the Wall: Calligraphy in the January 25 and June 30 Revolutions*
 
 ---
 
